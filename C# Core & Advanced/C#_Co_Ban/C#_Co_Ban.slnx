@@ -1,0 +1,14 @@
+<Solution>
+  <Project Path="Bai1/Bai1.csproj" />
+  <Project Path="Bai10/Bai10.csproj" />
+  <Project Path="Bai11/Bai11.csproj" />
+  <Project Path="Bai2/Bai2.csproj" />
+  <Project Path="Bai3/Bai3.csproj" />
+  <Project Path="Bai4/Bai4.csproj" />
+  <Project Path="Bai5/Bai5.csproj" />
+  <Project Path="Bai6/Bai6.csproj" />
+  <Project Path="Bai7/Bai7.csproj" />
+  <Project Path="Bai8/Bai8.csproj" />
+  <Project Path="Bai9/Bai9.csproj" />
+  <Project Path="C#_Co_Ban/C#_Co_Ban.csproj" />
+</Solution>
