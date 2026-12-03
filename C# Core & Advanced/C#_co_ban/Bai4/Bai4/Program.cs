@@ -1,9 +1,0 @@
-﻿//byte
-//int 
-//long 
-//float
-//double
-//char
-//bool
-//decimal
-//string 
