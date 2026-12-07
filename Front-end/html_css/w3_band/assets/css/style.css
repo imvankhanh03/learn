@@ -1,103 +1,80 @@
-/* Reset CSS */
+/* =====================================
+1. RESET & GLOBAL
+===================================== */
+
 * {
-    padding: 0;
     margin: 0;
+    padding: 0;
     box-sizing: border-box;
-    
 }
 
 html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 46px;
+}
+
+body {
     font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    line-height: 1.5;
 }
 
-/* 
-1. Từ ngoài vào trong 
-2. Từ trên xuống dưới 
-3. Từ tổng quan đến chi tiêt
-*/
-
-/* 
-1. Vị trí
-2. Kích thước (width, height)
-3. Màu sắc 
-4. Kiểu dáng (kiểu chữ, hình tròn, vuông...)
-*/
-
-#main {
-
+button,
+input,
+textarea {
+    font-family: inherit;
 }
+
+/* =====================================
+2. HEADER & NAVBAR
+===================================== */
 
 #header {
     height: 46px;
     background-color: #000;
-    position: fixed;
-    top: 0;
-    left: 0;
-    right: 0;
+    z-index: 1030;
 }
 
-#nav {
-    display: inline-block;
+#header .navbar {
+    min-height: 46px;
+    background-color: #000;
 }
 
-#nav, .subnav {
-    list-style-type: none;
-}
-
-#nav > li {
-    display: inline-block;
-}
-
-#nav li {
-    position: relative;
-}
-
-#nav > li > a {
-    color: #fff;
-    text-transform: uppercase;
-
-}
-
-#nav li a {
-    text-decoration: none; /*bỏ gạch chân*/
-    line-height: 46px; /*căn giữa*/
+#nav .nav-link {
+    height: 46px;
     padding: 0 24px;
-    display: block;
+    color: #fff;
+    line-height: 46px;
+    text-transform: uppercase;
 }
 
-#nav li:hover .subnav {
-    display: block;
-}
-
-#nav > li:hover > a,
-#nav .subnav li:hover a {
+#nav .nav-link:hover,
+#nav .nav-link:focus {
     color: #000;
     background-color: #ccc;
 }
 
-#nav .subnav {
-    display: none;
-    position: absolute;
-    top: 100%;
-    left: 0;
+#nav .dropdown-menu {
     min-width: 160px;
+    padding: 0;
     background-color: #fff;
-    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
 }
 
-#nav .subnav a {
+#nav .dropdown-item {
+    padding: 10px 12px;
     color: #000;
-    padding: 0 12px;
-    line-height: 38px;
 }
 
-#nav .nav-arrow-down {
-    font-size: 14px;
+#nav .dropdown-item:hover {
+    background-color: #ccc;
 }
 
 #header .search-btn {
-    float: right;
-    padding: 0 21px;
+    width: 65px;
+    height: 46px;
+    border: 0;
+    color: #fff;
+    background-color: #000;
     cursor: pointer;
 }
 
@@ -105,21 +82,479 @@ html {
     background-color: #f44336;
 }
 
-#header .search-icon {
-    color: #fff;
-    font-size: 20px;
-    line-height: 46px;
-
-}
+/* =====================================
+3. SLIDER
+===================================== */
 
 #slider {
+    position: relative;
+    width: 100%;
     margin-top: 46px;
+    padding-top: 50%;
+    background-image: url("../img/slider/slider1.jpg");
+    background-position: top center;
+    background-size: cover;
+    background-repeat: no-repeat;
 }
 
-#content {
-
+#slider .text-content {
+    position: absolute;
+    bottom: 47px;
+    left: 0;
+    width: 100%;
+    color: #fff;
+    text-align: center;
 }
+
+#slider .text-heading {
+    font-size: 25px;
+    font-weight: 500;
+}
+
+#slider .text-desc {
+    margin-top: 25px;
+    font-size: 15px;
+}
+
+/* =====================================
+4. CONTENT SECTION
+===================================== */
+
+.content-section {
+    padding: 64px 0 112px;
+}
+
+.section-heading {
+    text-align: center;
+    font-size: 30px;
+    font-weight: 500;
+    letter-spacing: 4px;
+}
+
+.section-sub-heading {
+    margin-top: 25px;
+    text-align: center;
+    font-size: 15px;
+    font-style: italic;
+    opacity: 0.6;
+}
+
+.about-text {
+    margin-top: 25px;
+    text-align: justify;
+    line-height: 1.5;
+}
+
+/* =====================================
+5. MEMBERS
+===================================== */
+
+.members-list {
+    margin-top: 48px;
+}
+
+.member-name {
+    margin-bottom: 0;
+    font-size: 15px;
+}
+
+.member-img {
+    width: 154px;
+    margin-top: 15px;
+    border-radius: 4px;
+}
+
+/* =====================================
+6. TOUR
+===================================== */
+
+.tour-section {
+    color: #fff;
+    background-color: #000;
+}
+
+.tickets-list {
+    margin-top: 40px;
+    color: #757575;
+    background-color: #fff;
+}
+
+.tickets-list li {
+    position: relative;
+    padding: 11px 16px;
+    border-bottom: 1px solid #ddd;
+}
+
+.sold-out {
+    margin-left: 16px;
+    padding: 3px 5px;
+    color: #fff;
+    background-color: #f44336;
+}
+
+.quantity {
+    float: right;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    color: #fff;
+    background-color: #000;
+    line-height: 24px;
+    text-align: center;
+}
+
+.places-list {
+    margin-top: 32px;
+    margin-bottom: 48px;
+}
+
+.place-card {
+    overflow: hidden;
+    color: #000;
+    background-color: #fff;
+}
+
+.place-img {
+    display: block;
+    width: 100%;
+    transition: opacity 0.3s;
+}
+
+.place-img:hover {
+    opacity: 0.6;
+}
+
+.place-body {
+    padding: 16px;
+}
+
+.place-heading {
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.place-time {
+    margin-top: 15px;
+    color: #757575;
+}
+
+.place-desc {
+    margin-top: 15px;
+}
+
+.place-buy-btn {
+    padding: 10px 16px;
+    border: 0;
+    border-radius: 0;
+    color: #fff;
+    background-color: #000;
+}
+
+.place-buy-btn:hover {
+    color: #000;
+    background-color: #ccc;
+}
+
+/* =====================================
+7. CONTACT
+===================================== */
+
+.contact-content {
+    margin-top: 48px;
+}
+
+.contact-info {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.contact-info p {
+    margin-bottom: 4px;
+}
+
+.contact-info i {
+    display: inline-block;
+    width: 30px;
+}
+
+.contact-form .form-control {
+    padding: 10px;
+    border-radius: 0;
+    font-size: 15px;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+/* =====================================
+8. MAP
+===================================== */
+
+.map-section img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* =====================================
+9. FOOTER
+===================================== */
 
 #footer {
+    padding: 64px 16px;
+    text-align: center;
+}
 
+.social-list {
+    margin-bottom: 15px;
+    font-size: 24px;
+}
+
+.social-list a {
+    margin: 0 2px;
+    color: rgba(0, 0, 0, 0.6);
+    text-decoration: none;
+}
+
+.social-list a:hover {
+    color: rgba(0, 0, 0, 0.3);
+}
+
+.copy-right {
+    color: rgba(0, 0, 0, 0.6);
+}
+
+.copy-right a {
+    color: inherit;
+}
+
+/* =====================================
+10. BOOTSTRAP MODAL CUSTOMIZATION
+===================================== */
+
+#ticketModal .modal-header {
+    min-height: 130px;
+    justify-content: center;
+    border-bottom: 0;
+    border-radius: 0;
+    color: #fff;
+    background-color: #009688;
+}
+
+#ticketModal .modal-title {
+    font-size: 30px;
+    font-weight: 400;
+}
+
+#ticketModal .modal-title i {
+    margin-right: 12px;
+}
+
+#ticketModal .modal-body {
+    padding: 24px 16px;
+}
+
+#ticketModal .modal-footer {
+    border-top: 0;
+}
+
+#ticketModal .form-control {
+    padding: 10px;
+    border-radius: 0;
+}
+
+#ticketModal .btn-success {
+    padding: 14px;
+    border: 0;
+    border-radius: 0;
+    background-color: #009688;
+}
+
+#ticketModal .btn-success:hover {
+    background-color: #00796b;
+}
+
+/* =====================================
+11. TABLET
+   768px - 991px
+===================================== */
+
+@media (max-width: 991.98px) {
+    .content-section {
+        padding: 56px 0 80px;
+    }
+
+    .section-heading {
+        font-size: 28px;
+    }
+
+    .place-body {
+        padding: 12px;
+    }
+
+    .place-desc {
+        font-size: 14px;
+    }
+}
+
+/* =====================================
+12. MOBILE
+   Below 768px
+===================================== */
+
+@media (max-width: 767.98px) {
+    /* Mobile Navbar */
+    #header {
+        height: auto;
+        min-height: 46px;
+    }
+
+    #header .navbar {
+        min-height: 46px;
+    }
+
+    #header .navbar-toggler {
+        height: 46px;
+        margin-right: 8px;
+    }
+
+    #header .navbar-collapse {
+        background-color: #000;
+    }
+
+    #nav .nav-link {
+        height: auto;
+        padding: 10px 20px;
+        line-height: 24px;
+    }
+
+    #nav .dropdown-menu {
+        background-color: #fff;
+    }
+
+    #nav .dropdown-item {
+        padding: 10px 24px;
+    }
+
+    /* Slider */
+    #slider {
+        min-height: 230px;
+        padding-top: 0;
+        background-position: center;
+    }
+
+    #slider .text-content {
+        bottom: 20px;
+        padding: 0 12px;
+    }
+
+    #slider .text-heading {
+        font-size: 21px;
+    }
+
+    #slider .text-desc {
+        margin-top: 8px;
+        font-size: 13px;
+    }
+
+    /* Content */
+    .content-section {
+        padding: 48px 0 64px;
+    }
+
+    .section-heading {
+        font-size: 25px;
+        letter-spacing: 3px;
+    }
+
+    .section-sub-heading {
+        margin-top: 18px;
+    }
+
+    .about-text {
+        text-align: left;
+        font-size: 14px;
+    }
+
+    /* Members */
+    .members-list {
+        margin-top: 32px;
+    }
+
+    .member-img {
+        width: 154px;
+        max-width: 80%;
+    }
+
+    /* Tour */
+    .tour-section .content-section {
+        padding: 48px 0;
+    }
+
+    .places-list {
+        margin-bottom: 0;
+    }
+
+    .place-card {
+        height: 100%;
+    }
+
+    /* Contact */
+    .contact-content {
+        margin-top: 32px;
+    }
+
+    .contact-info {
+        font-size: 16px;
+    }
+
+    .contact-form .form-control {
+        padding: 12px;
+    }
+
+    .contact-form .place-buy-btn {
+        width: 100%;
+    }
+
+    /* Footer */
+    #footer {
+        padding: 48px 16px;
+    }
+
+    /* Modal */
+    #ticketModal .modal-header {
+        min-height: 100px;
+    }
+
+    #ticketModal .modal-title {
+        font-size: 24px;
+    }
+}
+
+/* =====================================
+13. SMALL MOBILE
+   Below 400px
+===================================== */
+
+@media (max-width: 399.98px) {
+    #slider {
+        min-height: 190px;
+    }
+
+    #slider .text-heading {
+        font-size: 18px;
+    }
+
+    .section-heading {
+        font-size: 22px;
+    }
+
+    .contact-info {
+        font-size: 15px;
+    }
+
+    #footer {
+        padding: 40px 12px;
+    }
 }
