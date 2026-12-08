@@ -1,0 +1,17 @@
+D:\Workpaces\Github\learn\C#\lab2\lab2_0\lab2_0\bin\Debug\net10.0\lab2_0.exe
+D:\Workpaces\Github\learn\C#\lab2\lab2_0\lab2_0\bin\Debug\net10.0\lab2_0.deps.json
+D:\Workpaces\Github\learn\C#\lab2\lab2_0\lab2_0\bin\Debug\net10.0\lab2_0.runtimeconfig.json
+D:\Workpaces\Github\learn\C#\lab2\lab2_0\lab2_0\bin\Debug\net10.0\lab2_0.runtimeconfig.dev.json
+D:\Workpaces\Github\learn\C#\lab2\lab2_0\lab2_0\bin\Debug\net10.0\lab2_0.dll
+D:\Workpaces\Github\learn\C#\lab2\lab2_0\lab2_0\bin\Debug\net10.0\lab2_0.pdb
+D:\Workpaces\Github\learn\C#\lab2\lab2_0\lab2_0\obj\Debug\net10.0\lab2_0.GeneratedMSBuildEditorConfig.editorconfig
+D:\Workpaces\Github\learn\C#\lab2\lab2_0\lab2_0\obj\Debug\net10.0\lab2_0.AssemblyInfoInputs.cache
+D:\Workpaces\Github\learn\C#\lab2\lab2_0\lab2_0\obj\Debug\net10.0\lab2_0.AssemblyInfo.cs
+D:\Workpaces\Github\learn\C#\lab2\lab2_0\lab2_0\obj\Debug\net10.0\lab2_0.csproj.CoreCompileInputs.cache
+D:\Workpaces\Github\learn\C#\lab2\lab2_0\lab2_0\obj\Debug\net10.0\lab2_0.sourcelink.json
+D:\Workpaces\Github\learn\C#\lab2\lab2_0\lab2_0\obj\Debug\net10.0\lab2_0.dll
+D:\Workpaces\Github\learn\C#\lab2\lab2_0\lab2_0\obj\Debug\net10.0\refint\lab2_0.dll
+D:\Workpaces\Github\learn\C#\lab2\lab2_0\lab2_0\obj\Debug\net10.0\lab2_0.pdb
+D:\Workpaces\Github\learn\C#\lab2\lab2_0\lab2_0\obj\Debug\net10.0\lab2_0.genruntimeconfig.cache
+D:\Workpaces\Github\learn\C#\lab2\lab2_0\lab2_0\obj\Debug\net10.0\ref\lab2_0.dll
+D:\Workpaces\Github\learn\C#\lab2\lab2_0\lab2_0\obj\Debug\net10.0\lab2_0.csproj.Up2Date
