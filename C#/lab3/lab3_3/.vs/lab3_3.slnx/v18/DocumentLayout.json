@@ -1,0 +1,74 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Workpaces\\Github\\learn\\C#\\lab3\\lab3_3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{60F2729C-E55C-4B4B-986E-C0F28DF2FD3A}|lab3_3\\lab3_3.csproj|d:\\workpaces\\github\\learn\\c#\\lab3\\lab3_3\\lab3_3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60F2729C-E55C-4B4B-986E-C0F28DF2FD3A}|lab3_3\\lab3_3.csproj|solutionrelative:lab3_3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60F2729C-E55C-4B4B-986E-C0F28DF2FD3A}|lab3_3\\lab3_3.csproj|d:\\workpaces\\github\\learn\\c#\\lab3\\lab3_3\\lab3_3\\studentmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60F2729C-E55C-4B4B-986E-C0F28DF2FD3A}|lab3_3\\lab3_3.csproj|solutionrelative:lab3_3\\studentmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60F2729C-E55C-4B4B-986E-C0F28DF2FD3A}|lab3_3\\lab3_3.csproj|d:\\workpaces\\github\\learn\\c#\\lab3\\lab3_3\\lab3_3\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60F2729C-E55C-4B4B-986E-C0F28DF2FD3A}|lab3_3\\lab3_3.csproj|solutionrelative:lab3_3\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StudentModel.cs",
+              "DocumentMoniker": "D:\\Workpaces\\Github\\learn\\C#\\lab3\\lab3_3\\lab3_3\\StudentModel.cs",
+              "RelativeDocumentMoniker": "lab3_3\\StudentModel.cs",
+              "ToolTip": "D:\\Workpaces\\Github\\learn\\C#\\lab3\\lab3_3\\lab3_3\\StudentModel.cs",
+              "RelativeToolTip": "lab3_3\\StudentModel.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAMwDYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T16:23:20.449Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\Workpaces\\Github\\learn\\C#\\lab3\\lab3_3\\lab3_3\\Student.cs",
+              "RelativeDocumentMoniker": "lab3_3\\Student.cs",
+              "ToolTip": "D:\\Workpaces\\Github\\learn\\C#\\lab3\\lab3_3\\lab3_3\\Student.cs",
+              "RelativeToolTip": "lab3_3\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T16:20:53.184Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Workpaces\\Github\\learn\\C#\\lab3\\lab3_3\\lab3_3\\Program.cs",
+              "RelativeDocumentMoniker": "lab3_3\\Program.cs",
+              "ToolTip": "D:\\Workpaces\\Github\\learn\\C#\\lab3\\lab3_3\\lab3_3\\Program.cs",
+              "RelativeToolTip": "lab3_3\\Program.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAhwBUAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T16:20:37.883Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
