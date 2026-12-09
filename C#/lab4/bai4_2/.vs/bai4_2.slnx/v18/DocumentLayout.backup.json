@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Workpaces\\Github\\learn\\C#\\lab4\\bai4_2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FD30BB26-06BC-4A96-853D-3BF27FF83FA1}|bai4_2\\bai4_2.csproj|d:\\workpaces\\github\\learn\\c#\\lab4\\bai4_2\\bai4_2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD30BB26-06BC-4A96-853D-3BF27FF83FA1}|bai4_2\\bai4_2.csproj|solutionrelative:bai4_2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD30BB26-06BC-4A96-853D-3BF27FF83FA1}|bai4_2\\bai4_2.csproj|d:\\workpaces\\github\\learn\\c#\\lab4\\bai4_2\\bai4_2\\nhanvienbanhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD30BB26-06BC-4A96-853D-3BF27FF83FA1}|bai4_2\\bai4_2.csproj|solutionrelative:bai4_2\\nhanvienbanhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD30BB26-06BC-4A96-853D-3BF27FF83FA1}|bai4_2\\bai4_2.csproj|d:\\workpaces\\github\\learn\\c#\\lab4\\bai4_2\\bai4_2\\congnhan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD30BB26-06BC-4A96-853D-3BF27FF83FA1}|bai4_2\\bai4_2.csproj|solutionrelative:bai4_2\\congnhan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD30BB26-06BC-4A96-853D-3BF27FF83FA1}|bai4_2\\bai4_2.csproj|d:\\workpaces\\github\\learn\\c#\\lab4\\bai4_2\\bai4_2\\nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD30BB26-06BC-4A96-853D-3BF27FF83FA1}|bai4_2\\bai4_2.csproj|solutionrelative:bai4_2\\nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CongNhan.cs",
+              "DocumentMoniker": "D:\\Workpaces\\Github\\learn\\C#\\lab4\\bai4_2\\bai4_2\\CongNhan.cs",
+              "RelativeDocumentMoniker": "bai4_2\\CongNhan.cs",
+              "ToolTip": "D:\\Workpaces\\Github\\learn\\C#\\lab4\\bai4_2\\bai4_2\\CongNhan.cs*",
+              "RelativeToolTip": "bai4_2\\CongNhan.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T09:09:31.649Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NhanVienBanHang.cs",
+              "DocumentMoniker": "D:\\Workpaces\\Github\\learn\\C#\\lab4\\bai4_2\\bai4_2\\NhanVienBanHang.cs",
+              "RelativeDocumentMoniker": "bai4_2\\NhanVienBanHang.cs",
+              "ToolTip": "D:\\Workpaces\\Github\\learn\\C#\\lab4\\bai4_2\\bai4_2\\NhanVienBanHang.cs",
+              "RelativeToolTip": "bai4_2\\NhanVienBanHang.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T08:59:27.58Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NhanVien.cs",
+              "DocumentMoniker": "D:\\Workpaces\\Github\\learn\\C#\\lab4\\bai4_2\\bai4_2\\NhanVien.cs",
+              "RelativeDocumentMoniker": "bai4_2\\NhanVien.cs",
+              "ToolTip": "D:\\Workpaces\\Github\\learn\\C#\\lab4\\bai4_2\\bai4_2\\NhanVien.cs",
+              "RelativeToolTip": "bai4_2\\NhanVien.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T08:52:00.762Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Workpaces\\Github\\learn\\C#\\lab4\\bai4_2\\bai4_2\\Program.cs",
+              "RelativeDocumentMoniker": "bai4_2\\Program.cs",
+              "ToolTip": "D:\\Workpaces\\Github\\learn\\C#\\lab4\\bai4_2\\bai4_2\\Program.cs",
+              "RelativeToolTip": "bai4_2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T08:51:46.88Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

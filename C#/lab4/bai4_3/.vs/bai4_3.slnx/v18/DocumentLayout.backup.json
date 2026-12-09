@@ -1,0 +1,38 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Workpaces\\Github\\learn\\C#\\lab4\\bai4_3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3713D706-0C67-48CE-AEEA-DDEFB4381C4A}|bai4_3\\bai4_3.csproj|d:\\workpaces\\github\\learn\\c#\\lab4\\bai4_3\\bai4_3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3713D706-0C67-48CE-AEEA-DDEFB4381C4A}|bai4_3\\bai4_3.csproj|solutionrelative:bai4_3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Workpaces\\Github\\learn\\C#\\lab4\\bai4_3\\bai4_3\\Program.cs",
+              "RelativeDocumentMoniker": "bai4_3\\Program.cs",
+              "ToolTip": "D:\\Workpaces\\Github\\learn\\C#\\lab4\\bai4_3\\bai4_3\\Program.cs",
+              "RelativeToolTip": "bai4_3\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T09:15:14.824Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
