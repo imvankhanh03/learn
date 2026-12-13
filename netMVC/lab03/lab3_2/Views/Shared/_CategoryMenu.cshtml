@@ -1,0 +1,22 @@
+﻿@model List<string>
+
+<div class="category-box">
+
+    <div class="section-title">
+        Danh mục sản phẩm
+    </div>
+
+    <ul class="category-list">
+
+        @foreach (var category in Model)
+        {
+            <li>
+                <a href="#">
+                    @category
+                </a>
+            </li>
+        }
+
+    </ul>
+
+</div>

@@ -1,0 +1,63 @@
+﻿@model lab3_2.Models.HomeIndexViewModel
+
+@{
+    ViewData["Title"] = "Trang chủ";
+}
+
+<div class="main-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        @await Html.PartialAsync(
+            "_CategoryMenu",
+            Model.Categories
+        )
+
+        <div class="advertisement">
+            <img src="/images/product.jpg"
+                 alt="Quảng cáo" />
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="content">
+
+        <!-- SẢN PHẨM MỚI NHẤT -->
+        <section class="product-section">
+
+            <div class="section-title">
+                Sản phẩm mới nhất
+            </div>
+
+            <div class="product-grid">
+
+                @foreach (var product in Model.LatestProducts)
+                {
+                    <div class="product-card">
+
+                        <img src="@product.Image"
+                             alt="@product.Name" />
+
+                        <h3>@product.Name</h3>
+
+                        <p class="product-price">
+                            @product.Price.ToString("N0") VNĐ
+                        </p>
+
+                    </div>
+                }
+
+            </div>
+
+        </section>
+
+
+        <!-- VIEW COMPONENT -->
+        @await Component.InvokeAsync("HotProduct")
+
+    </main>
+
+</div>

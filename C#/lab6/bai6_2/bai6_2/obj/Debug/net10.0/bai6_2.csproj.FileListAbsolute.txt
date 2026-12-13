@@ -1,0 +1,17 @@
+D:\Workpaces\Github\learn\C#\lab6\bai6_2\bai6_2\bin\Debug\net10.0\bai6_2.exe
+D:\Workpaces\Github\learn\C#\lab6\bai6_2\bai6_2\bin\Debug\net10.0\bai6_2.deps.json
+D:\Workpaces\Github\learn\C#\lab6\bai6_2\bai6_2\bin\Debug\net10.0\bai6_2.runtimeconfig.json
+D:\Workpaces\Github\learn\C#\lab6\bai6_2\bai6_2\bin\Debug\net10.0\bai6_2.runtimeconfig.dev.json
+D:\Workpaces\Github\learn\C#\lab6\bai6_2\bai6_2\bin\Debug\net10.0\bai6_2.dll
+D:\Workpaces\Github\learn\C#\lab6\bai6_2\bai6_2\bin\Debug\net10.0\bai6_2.pdb
+D:\Workpaces\Github\learn\C#\lab6\bai6_2\bai6_2\obj\Debug\net10.0\bai6_2.GeneratedMSBuildEditorConfig.editorconfig
+D:\Workpaces\Github\learn\C#\lab6\bai6_2\bai6_2\obj\Debug\net10.0\bai6_2.AssemblyInfoInputs.cache
+D:\Workpaces\Github\learn\C#\lab6\bai6_2\bai6_2\obj\Debug\net10.0\bai6_2.AssemblyInfo.cs
+D:\Workpaces\Github\learn\C#\lab6\bai6_2\bai6_2\obj\Debug\net10.0\bai6_2.csproj.CoreCompileInputs.cache
+D:\Workpaces\Github\learn\C#\lab6\bai6_2\bai6_2\obj\Debug\net10.0\bai6_2.sourcelink.json
+D:\Workpaces\Github\learn\C#\lab6\bai6_2\bai6_2\obj\Debug\net10.0\bai6_2.dll
+D:\Workpaces\Github\learn\C#\lab6\bai6_2\bai6_2\obj\Debug\net10.0\refint\bai6_2.dll
+D:\Workpaces\Github\learn\C#\lab6\bai6_2\bai6_2\obj\Debug\net10.0\bai6_2.pdb
+D:\Workpaces\Github\learn\C#\lab6\bai6_2\bai6_2\obj\Debug\net10.0\bai6_2.genruntimeconfig.cache
+D:\Workpaces\Github\learn\C#\lab6\bai6_2\bai6_2\obj\Debug\net10.0\ref\bai6_2.dll
+D:\Workpaces\Github\learn\C#\lab6\bai6_2\bai6_2\obj\Debug\net10.0\bai6_2.csproj.Up2Date

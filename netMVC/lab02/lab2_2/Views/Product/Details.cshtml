@@ -1,0 +1,38 @@
+﻿@model lab2_2.Models.Product
+@{
+    ViewData["Title"] = "Chi tiết sản phẩm";
+}
+
+<h3 class="mb-4">Chi tiết sản phẩm</h3>
+
+<div class="row align-items-start">
+    <div class="col-md-5 text-center mb-4">
+        <img src="~/images/@Model.Image" alt="@Model.Name" class="img-fluid" style="max-height: 360px; object-fit: contain;" />
+    </div>
+
+    <div class="col-md-7">
+        <h4 class="mb-3">Sản phẩm: @Model.Name</h4>
+
+        <p class="fs-5">
+            @if (Model.SalePrice > 0 && Model.SalePrice < Model.Price)
+            {
+                <span class="text-decoration-line-through text-muted me-2">Giá gốc: @Model.Price.ToString("N0")</span>
+                <span class="fw-bold text-danger">Giá mới: @Model.SalePrice.ToString("N0")</span>
+            }
+            else
+            {
+                <span class="fw-bold">Giá: @Model.Price.ToString("N0")</span>
+            }
+        </p>
+
+        <div class="mb-3">
+            <div class="fw-semibold mb-1">Mô tả:</div>
+            <p class="text-muted">@Model.Description</p>
+        </div>
+
+        <p><strong>Trạng thái:</strong> @(Model.Status ? "Còn hàng" : "Hết hàng")</p>
+        <p><strong>Ngày đăng:</strong> @Model.CreatedAt.ToString("dd/MM/yyyy HH:mm:ss")</p>
+
+        <a asp-controller="Product" asp-action="Index" class="btn btn-danger mt-2">Về danh sách</a>
+    </div>
+</div>

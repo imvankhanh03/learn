@@ -1,0 +1,83 @@
+﻿
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="utf-8" />
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0" />
+
+    <title>@ViewData["Title"] - Demo Lab</title>
+
+    <link rel="stylesheet"
+          href="~/css/site.css"
+          asp-append-version="true" />
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <div class="logo">
+            DEMO LAB
+        </div>
+
+        <nav class="navigation">
+
+            <a href="/">Trang chủ</a>
+
+            <a href="#">Giới thiệu</a>
+
+            <a href="#">Liên hệ</a>
+
+            <a href="#">Sản phẩm</a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- MAIN -->
+    <div class="page-container">
+
+        @RenderBody()
+
+    </div>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-column">
+
+            <h3>GIỚI THIỆU</h3>
+
+            <p>
+                Website giới thiệu và kinh doanh
+                các sản phẩm gia dụng chất lượng.
+            </p>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h3>LIÊN HỆ</h3>
+
+            <p>
+                Địa chỉ: Việt Nam
+            </p>
+
+            <p>
+                Email: contact@example.com
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>

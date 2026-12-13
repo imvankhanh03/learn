@@ -1,0 +1,235 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Workpaces\\Github\\learn\\netMVC\\lab03\\lab3_1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{36AD96CA-EDD6-F191-2872-152F9F112185}|lab3_1.csproj|d:\\workpaces\\github\\learn\\netmvc\\lab03\\lab3_1\\views\\shared\\my_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{36AD96CA-EDD6-F191-2872-152F9F112185}|lab3_1.csproj|solutionrelative:views\\shared\\my_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36AD96CA-EDD6-F191-2872-152F9F112185}|lab3_1.csproj|d:\\workpaces\\github\\learn\\netmvc\\lab03\\lab3_1\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{36AD96CA-EDD6-F191-2872-152F9F112185}|lab3_1.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36AD96CA-EDD6-F191-2872-152F9F112185}|lab3_1.csproj|d:\\workpaces\\github\\learn\\netmvc\\lab03\\lab3_1\\views\\shared\\components\\bool\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{36AD96CA-EDD6-F191-2872-152F9F112185}|lab3_1.csproj|solutionrelative:views\\shared\\components\\bool\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36AD96CA-EDD6-F191-2872-152F9F112185}|lab3_1.csproj|d:\\workpaces\\github\\learn\\netmvc\\lab03\\lab3_1\\viewcomponents\\bookviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36AD96CA-EDD6-F191-2872-152F9F112185}|lab3_1.csproj|solutionrelative:viewcomponents\\bookviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36AD96CA-EDD6-F191-2872-152F9F112185}|lab3_1.csproj|d:\\workpaces\\github\\learn\\netmvc\\lab03\\lab3_1\\lab3_1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{36AD96CA-EDD6-F191-2872-152F9F112185}|lab3_1.csproj|solutionrelative:lab3_1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36AD96CA-EDD6-F191-2872-152F9F112185}|lab3_1.csproj|d:\\workpaces\\github\\learn\\netmvc\\lab03\\lab3_1\\views\\book\\popularbook.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{36AD96CA-EDD6-F191-2872-152F9F112185}|lab3_1.csproj|solutionrelative:views\\book\\popularbook.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36AD96CA-EDD6-F191-2872-152F9F112185}|lab3_1.csproj|d:\\workpaces\\github\\learn\\netmvc\\lab03\\lab3_1\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36AD96CA-EDD6-F191-2872-152F9F112185}|lab3_1.csproj|solutionrelative:controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36AD96CA-EDD6-F191-2872-152F9F112185}|lab3_1.csproj|d:\\workpaces\\github\\learn\\netmvc\\lab03\\lab3_1\\views\\shared\\_banner.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{36AD96CA-EDD6-F191-2872-152F9F112185}|lab3_1.csproj|solutionrelative:views\\shared\\_banner.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36AD96CA-EDD6-F191-2872-152F9F112185}|lab3_1.csproj|d:\\workpaces\\github\\learn\\netmvc\\lab03\\lab3_1\\views\\book\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{36AD96CA-EDD6-F191-2872-152F9F112185}|lab3_1.csproj|solutionrelative:views\\book\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36AD96CA-EDD6-F191-2872-152F9F112185}|lab3_1.csproj|d:\\workpaces\\github\\learn\\netmvc\\lab03\\lab3_1\\views\\book\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{36AD96CA-EDD6-F191-2872-152F9F112185}|lab3_1.csproj|solutionrelative:views\\book\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36AD96CA-EDD6-F191-2872-152F9F112185}|lab3_1.csproj|d:\\workpaces\\github\\learn\\netmvc\\lab03\\lab3_1\\views\\book\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{36AD96CA-EDD6-F191-2872-152F9F112185}|lab3_1.csproj|solutionrelative:views\\book\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36AD96CA-EDD6-F191-2872-152F9F112185}|lab3_1.csproj|d:\\workpaces\\github\\learn\\netmvc\\lab03\\lab3_1\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36AD96CA-EDD6-F191-2872-152F9F112185}|lab3_1.csproj|solutionrelative:models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "my_layout.cshtml",
+              "DocumentMoniker": "D:\\Workpaces\\Github\\learn\\netMVC\\lab03\\lab3_1\\Views\\Shared\\my_layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\my_layout.cshtml",
+              "ToolTip": "D:\\Workpaces\\Github\\learn\\netMVC\\lab03\\lab3_1\\Views\\Shared\\my_layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\my_layout.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAUwDYAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-13T08:56:11.631Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Default.cshtml",
+              "DocumentMoniker": "D:\\Workpaces\\Github\\learn\\netMVC\\lab03\\lab3_1\\Views\\Shared\\Components\\Bool\\Default.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\Components\\Bool\\Default.cshtml",
+              "ToolTip": "D:\\Workpaces\\Github\\learn\\netMVC\\lab03\\lab3_1\\Views\\Shared\\Components\\Bool\\Default.cshtml",
+              "RelativeToolTip": "Views\\Shared\\Components\\Bool\\Default.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-13T08:53:06.274Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BookViewComponent.cs",
+              "DocumentMoniker": "D:\\Workpaces\\Github\\learn\\netMVC\\lab03\\lab3_1\\ViewComponents\\BookViewComponent.cs",
+              "RelativeDocumentMoniker": "ViewComponents\\BookViewComponent.cs",
+              "ToolTip": "D:\\Workpaces\\Github\\learn\\netMVC\\lab03\\lab3_1\\ViewComponents\\BookViewComponent.cs",
+              "RelativeToolTip": "ViewComponents\\BookViewComponent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T08:50:58.507Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "lab3_1",
+              "DocumentMoniker": "D:\\Workpaces\\Github\\learn\\netMVC\\lab03\\lab3_1\\lab3_1.csproj",
+              "RelativeDocumentMoniker": "lab3_1.csproj",
+              "ToolTip": "D:\\Workpaces\\Github\\learn\\netMVC\\lab03\\lab3_1\\lab3_1.csproj",
+              "RelativeToolTip": "lab3_1.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-13T08:50:09.234Z",
+              "EditorCaption": "",
+              "OwnerCaption": "lab3_1"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PopularBook.cshtml",
+              "DocumentMoniker": "D:\\Workpaces\\Github\\learn\\netMVC\\lab03\\lab3_1\\Views\\Book\\PopularBook.cshtml",
+              "RelativeDocumentMoniker": "Views\\Book\\PopularBook.cshtml",
+              "ToolTip": "D:\\Workpaces\\Github\\learn\\netMVC\\lab03\\lab3_1\\Views\\Book\\PopularBook.cshtml",
+              "RelativeToolTip": "Views\\Book\\PopularBook.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-13T08:13:24.876Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_Banner.cshtml",
+              "DocumentMoniker": "D:\\Workpaces\\Github\\learn\\netMVC\\lab03\\lab3_1\\Views\\Shared\\_Banner.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Banner.cshtml",
+              "ToolTip": "D:\\Workpaces\\Github\\learn\\netMVC\\lab03\\lab3_1\\Views\\Shared\\_Banner.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Banner.cshtml",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAkwCcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-13T08:06:13.972Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Workpaces\\Github\\learn\\netMVC\\lab03\\lab3_1\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\Workpaces\\Github\\learn\\netMVC\\lab03\\lab3_1\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAiwBkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-13T03:06:52.839Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\Workpaces\\Github\\learn\\netMVC\\lab03\\lab3_1\\Views\\Book\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Book\\Edit.cshtml",
+              "ToolTip": "D:\\Workpaces\\Github\\learn\\netMVC\\lab03\\lab3_1\\Views\\Book\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Book\\Edit.cshtml",
+              "ViewState": "AgIAABQAAAAAAAAAAAAcwDIAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-13T03:05:21.741Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Workpaces\\Github\\learn\\netMVC\\lab03\\lab3_1\\Views\\Book\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Book\\Create.cshtml",
+              "ToolTip": "D:\\Workpaces\\Github\\learn\\netMVC\\lab03\\lab3_1\\Views\\Book\\Create.cshtml",
+              "RelativeToolTip": "Views\\Book\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-13T03:01:44.522Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Workpaces\\Github\\learn\\netMVC\\lab03\\lab3_1\\Views\\Book\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Book\\Index.cshtml",
+              "ToolTip": "D:\\Workpaces\\Github\\learn\\netMVC\\lab03\\lab3_1\\Views\\Book\\Index.cshtml",
+              "RelativeToolTip": "Views\\Book\\Index.cshtml",
+              "ViewState": "AgIAACUAAAAAAAAAAAAuwCUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-13T02:33:36.801Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BookController.cs",
+              "DocumentMoniker": "D:\\Workpaces\\Github\\learn\\netMVC\\lab03\\lab3_1\\Controllers\\BookController.cs",
+              "RelativeDocumentMoniker": "Controllers\\BookController.cs",
+              "ToolTip": "D:\\Workpaces\\Github\\learn\\netMVC\\lab03\\lab3_1\\Controllers\\BookController.cs",
+              "RelativeToolTip": "Controllers\\BookController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAIwCMAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T17:30:08.712Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Book.cs",
+              "DocumentMoniker": "D:\\Workpaces\\Github\\learn\\netMVC\\lab03\\lab3_1\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "Models\\Book.cs",
+              "ToolTip": "D:\\Workpaces\\Github\\learn\\netMVC\\lab03\\lab3_1\\Models\\Book.cs",
+              "RelativeToolTip": "Models\\Book.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAIwEIAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T17:12:46.089Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+﻿@{
+    ViewData["Title"] = "Trang chủ";
+}
+
+<!--Banner-->
+<div id="bannerCarousel" class="carousel slide mb-4" data-bs-ride="carousel">
+    <div class="carousel-indicators">
+        <button type="button" data-bs-target="#bannerCarousel" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#bannerCarousel" data-bs-slide-to="1"></button>
+        <button type="button" data-bs-target="#bannerCarousel" data-bs-slide-to="2"></button>
+    </div>
+
+    <div class="carousel-inner">
+        <div class="carousel-item active">
+            <div class="p-5 text-center text-white" style="background-color: #1b5e9c; min-height: 260px;">
+                <h1 class="display-5 fw-normal mb-3">Microsoft Azure</h1>
+                <p class="lead">Learn how microsoft's Azure cloud platform allows you to build, deploy, and scale web apps.</p>
+                <a href="#" class="btn btn-light btn-sm">Learn More</a>
+            </div>
+
+            <div class="p-5 text-center text-white" style="background-color: ##164b4d; min-height: 260px;">
+                <h1 class="display-5 fw-normal mb-3">ASP.NET Core MVC</h1>
+                <p class="lead">Xây dựng ứng dụng web hiện đại, tốc độ cao và dễ bảo trì.</p>
+                <a href="#" class="btn btn-light btn-sm">Xem sản phẩm</a>
+            </div>
+            <div class="p-5 text-center text-white" style="background-color: #1b5e9c; min-height: 260px;">
+                <h1 class="display-5 fw-normal mb-3">Quản lý sản phẩm</h1>
+                <p class="lead">Theo dõi danh sách và chi tiết sản phẩm nhanh chóng.</p>
+                <a href="#" class="btn btn-light btn-sm">Quản lý ngay</a>
+            </div>
+        </div>
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#bannerCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#bannerCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+    </button>
+</div>
+
+<!--Danh sách sản phẩm-->
+<h3 class="mb-3">Danh sách sản phẩm</h3>
+<div class="row">
+    @for(int i = 1; i <= 4; i++)
+    {
+        <div class="col-md-3 col-sm-6 mb-4">
+            <div class="card h-100 text-center p-3">
+                <img src="~/images/01.jpg" class="card-img-top mx-auto" alt="Product Name @i" style="170px; object-fit: contain;"/>
+                <div class="card-body">
+                    <h6 class="card-title mb-0">Product Name @i</h6>
+                </div>
+            </div>
+        </div>
+    }
+</div>
