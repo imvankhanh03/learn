@@ -1,0 +1,21 @@
+﻿@model IEnumerable<NetCoreLAB6_EF.Models.Product>
+@{
+    ViewData["Title"] = "Danh sách sản phẩm";
+}
+
+<h3>Danh sách sản phẩm</h3>
+<div class="row">
+    @foreach (var item in Model)
+    {
+        <div class="col-md-3 col-sm-6 mb-4">
+            <div class="card h-100 text-center p-2">
+                <img src="~/Product/@item.Image" alt="@item.Name"
+                     class="card-img-top mx-auto"
+                     style="height: 200px; object-fit: contain;" />
+                <div class="card-body">
+                    <p class="card-text fw-semibold mb-0">@item.Name</p>
+                </div>
+            </div>
+        </div>
+    }
+</div>

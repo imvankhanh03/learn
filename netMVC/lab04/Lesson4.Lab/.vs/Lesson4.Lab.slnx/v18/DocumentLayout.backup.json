@@ -1,0 +1,145 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Workpaces\\Github\\learn\\netMVC\\lab04\\Lesson4.Lab\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E715BE14-3F3A-412F-82F0-52CC908642EC}|Lesson4.Lab.csproj|d:\\workpaces\\github\\learn\\netmvc\\lab04\\lesson4.lab\\views\\peoples\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E715BE14-3F3A-412F-82F0-52CC908642EC}|Lesson4.Lab.csproj|solutionrelative:views\\peoples\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E715BE14-3F3A-412F-82F0-52CC908642EC}|Lesson4.Lab.csproj|d:\\workpaces\\github\\learn\\netmvc\\lab04\\lesson4.lab\\controllers\\peoplescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E715BE14-3F3A-412F-82F0-52CC908642EC}|Lesson4.Lab.csproj|solutionrelative:controllers\\peoplescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E715BE14-3F3A-412F-82F0-52CC908642EC}|Lesson4.Lab.csproj|d:\\workpaces\\github\\learn\\netmvc\\lab04\\lesson4.lab\\models\\datalocal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E715BE14-3F3A-412F-82F0-52CC908642EC}|Lesson4.Lab.csproj|solutionrelative:models\\datalocal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E715BE14-3F3A-412F-82F0-52CC908642EC}|Lesson4.Lab.csproj|d:\\workpaces\\github\\learn\\netmvc\\lab04\\lesson4.lab\\views\\peoples\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E715BE14-3F3A-412F-82F0-52CC908642EC}|Lesson4.Lab.csproj|solutionrelative:views\\peoples\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E715BE14-3F3A-412F-82F0-52CC908642EC}|Lesson4.Lab.csproj|d:\\workpaces\\github\\learn\\netmvc\\lab04\\lesson4.lab\\models\\people.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E715BE14-3F3A-412F-82F0-52CC908642EC}|Lesson4.Lab.csproj|solutionrelative:models\\people.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E715BE14-3F3A-412F-82F0-52CC908642EC}|Lesson4.Lab.csproj|d:\\workpaces\\github\\learn\\netmvc\\lab04\\lesson4.lab\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E715BE14-3F3A-412F-82F0-52CC908642EC}|Lesson4.Lab.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E715BE14-3F3A-412F-82F0-52CC908642EC}|Lesson4.Lab.csproj|d:\\workpaces\\github\\learn\\netmvc\\lab04\\lesson4.lab\\wwwroot\\images\\avatar\\01.png||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{E715BE14-3F3A-412F-82F0-52CC908642EC}|Lesson4.Lab.csproj|solutionrelative:wwwroot\\images\\avatar\\01.png||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\Workpaces\\Github\\learn\\netMVC\\lab04\\Lesson4.Lab\\Views\\Peoples\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Peoples\\Details.cshtml",
+              "ToolTip": "D:\\Workpaces\\Github\\learn\\netMVC\\lab04\\Lesson4.Lab\\Views\\Peoples\\Details.cshtml",
+              "RelativeToolTip": "Views\\Peoples\\Details.cshtml",
+              "ViewState": "AgIAADEAAAAAAAAAAAAAAE0AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-14T01:46:10.778Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\Workpaces\\Github\\learn\\netMVC\\lab04\\Lesson4.Lab\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "D:\\Workpaces\\Github\\learn\\netMVC\\lab04\\Lesson4.Lab\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T01:41:20.474Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "01.png -  [English (United States)] - PNG [447x447, 8 bit, PNG]",
+              "DocumentMoniker": "D:\\Workpaces\\Github\\learn\\netMVC\\lab04\\Lesson4.Lab\\wwwroot\\images\\avatar\\01.png",
+              "RelativeDocumentMoniker": "wwwroot\\images\\avatar\\01.png",
+              "ToolTip": "D:\\Workpaces\\Github\\learn\\netMVC\\lab04\\Lesson4.Lab\\wwwroot\\images\\avatar\\01.png -  [English (United States)] - PNG [447x447, 8 bit, PNG]",
+              "RelativeToolTip": "wwwroot\\images\\avatar\\01.png -  [English (United States)] - PNG [447x447, 8 bit, PNG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-12-14T01:41:17.836Z",
+              "EditorCaption": " -  [English (United States)] - PNG [447x447, 8 bit, PNG]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Workpaces\\Github\\learn\\netMVC\\lab04\\Lesson4.Lab\\Views\\Peoples\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Peoples\\Index.cshtml",
+              "ToolTip": "D:\\Workpaces\\Github\\learn\\netMVC\\lab04\\Lesson4.Lab\\Views\\Peoples\\Index.cshtml",
+              "RelativeToolTip": "Views\\Peoples\\Index.cshtml",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAIwEAAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-14T01:32:21.103Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PeoplesController.cs",
+              "DocumentMoniker": "D:\\Workpaces\\Github\\learn\\netMVC\\lab04\\Lesson4.Lab\\Controllers\\PeoplesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PeoplesController.cs",
+              "ToolTip": "D:\\Workpaces\\Github\\learn\\netMVC\\lab04\\Lesson4.Lab\\Controllers\\PeoplesController.cs",
+              "RelativeToolTip": "Controllers\\PeoplesController.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAUwBAAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T01:28:53.878Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DataLocal.cs",
+              "DocumentMoniker": "D:\\Workpaces\\Github\\learn\\netMVC\\lab04\\Lesson4.Lab\\Models\\DataLocal.cs",
+              "RelativeDocumentMoniker": "Models\\DataLocal.cs",
+              "ToolTip": "D:\\Workpaces\\Github\\learn\\netMVC\\lab04\\Lesson4.Lab\\Models\\DataLocal.cs",
+              "RelativeToolTip": "Models\\DataLocal.cs",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAAwDgAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T01:26:50.865Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "People.cs",
+              "DocumentMoniker": "D:\\Workpaces\\Github\\learn\\netMVC\\lab04\\Lesson4.Lab\\Models\\People.cs",
+              "RelativeDocumentMoniker": "Models\\People.cs",
+              "ToolTip": "D:\\Workpaces\\Github\\learn\\netMVC\\lab04\\Lesson4.Lab\\Models\\People.cs",
+              "RelativeToolTip": "Models\\People.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T01:20:00.481Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
